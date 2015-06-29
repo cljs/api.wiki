@@ -59,7 +59,7 @@ over writing long comments in code blocks.
 
 Examples are uniquely identified by a 6 digit hash:
 
-__[>> Example template with random ID generator](http://cljsinfo.github.io/api-docs/example-template.html)__
+__[>> Example template with random ID generator](http://cljsinfo.github.io/cljs-api-docs/example-template.html)__
 
     ===== Example#387a62
     
