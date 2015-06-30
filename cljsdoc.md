@@ -1,6 +1,6 @@
 The ClojureScript API Docs Builder auto-generates a lot of API information, but we want to supplement that data with markdown descriptions, usage examples, and related symbols.
 
-We use simple plaintext __cljsdoc__ files for this purpose.  There is one cljsdoc file for every symbol, containing the follow sections:
+To this end, we use simple plaintext __cljsdoc__ files.  There is one cljsdoc file for every symbol, containing the follow sections:
 
 - description (markdown-formatted)
 - usage examples (markdown-formatted)
@@ -49,7 +49,7 @@ As an example, here is the cljsdoc file for [`cljs.core/assoc-in`](https://githu
     ;;    {:password "nhoJ", :name "John", :age 43}]
     ```
 
-As you can see, the lines starting with `=====` are section delimiters.  The title of the section follows the equal signs.  All lines following the section title (until the next section) belong to that section.
+Lines starting with `=====` are section delimiters.  The title of the section follows the equal signs.  All lines following the section title (up to the next section line) belong to that section.
 
 | Section | Description |
 |:-----|:------------|
@@ -79,9 +79,11 @@ Here's an [[Examples Guide]] to help us write consistent examples.
 
 [UNFINISHED.md]:https://github.com/cljsinfo/cljs-api-docs/blob/catalog/UNFINISHED.md
 
-### Why this format?
+### Different versions?
 
-[@oakmac](http://github.com/oakmac) created this format to:
+There is currently no facility for applying cljsdoc files for different versions of an API symbol.
 
-- version-track doc files using git
-- encourage contributions through Pull Requests
+If this becomes a problem, we can either:
+
+- append version suffixes to cljsdoc filenames, which will be used from that version up to the next version with a matching cljsdoc version suffix.
+- we can apply a similar scheme on a section-by-section basis by appending section titles with version in parentheses.
