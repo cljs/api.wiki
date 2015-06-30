@@ -1,6 +1,6 @@
 The ClojureScript API Docs Builder auto-generates a lot of API information, but we want to supplement that data with markdown descriptions, usage examples, and related symbols.
 
-To this end, we use simple plaintext __cljsdoc__ files.  There is one cljsdoc file for every symbol, containing the follow sections:
+To this end, we use simple plaintext __cljsdoc__ files, namely one for every symbol.  The file can contain the following sections:
 
 - description (markdown-formatted)
 - usage examples (markdown-formatted)
