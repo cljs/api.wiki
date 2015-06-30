@@ -55,17 +55,32 @@ Lines starting with `=====` are section delimiters.  The title of the section fo
 | `===== Related` | list of related fully-qualified symbols (one per line) |
 | `===== Example` | markdown-formatted example |
 
-The __cljsdoc compiler__ will catch most of the mistakes that you can make, like misspelling sections or referring to non-existent ClojureScript symbols.  Also, if it detects new symbols that do not have cljsdoc files, it will create stub files for them.
-
-```
-lein run
-```
-
 ### Examples
 
 Example titles should have a hash like `===== Example#e76f20`.  This is done to create unique persisting anchor links to them. __[Generate example hash here](http://cljsinfo.github.io/cljs-api-docs/example-template.html)__
 
 Here's an [[Examples Guide]] to help us write consistent examples.
+
+### Checking Errors
+
+The __cljsdoc compiler__ will catch most of the mistakes that you can make, like misspelling sections or referring to non-existent ClojureScript symbols.  Also, if it detects new symbols that do not have cljsdoc files, it will create stub files for them.
+
+```
+$ lein run
+```
+
+_This will take 5-10 minutes to compile the first time. Subsequent runs take ~10s._
+
+### Previewing
+
+You can preview the reference page for the symbol by installing [Grip](https://github.com/joeyespo/grip) and running from the project root:
+
+```
+$ grip catalog
+ * Running on http://localhost:5000/ (Press CTRL+C to quit)
+```
+
+Then navigate to your symbol's reference page to see your changes.
 
 ### Contribution Workflow
 
