@@ -86,7 +86,7 @@ Then navigate to your symbol's reference page to see your changes.
 
  <table>
 <tr><td>:zap:</td>
-<td>All symbol pages have a link to the _cljsdoc_ file at the bottom for easier contribution.</td>
+<td>All symbol pages have a link to its _cljsdoc_ file at the bottom of its page for easier contribution.</td>
 </tr></table>
 
 If you want to see only symbols with unfinished cljsdoc files, follow this:
