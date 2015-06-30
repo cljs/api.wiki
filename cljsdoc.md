@@ -1,11 +1,12 @@
-The __cljsdoc__ format is a very simple plaintext file format that we use for supplementing the auto-generated API docs with:
+The ClojureScript API Docs Builder auto-generates a lot of API information, but we want to supplement that data with markdown descriptions, usage examples, and related symbols.
+
+We use simple plaintext __cljsdoc__ files for this purpose.  There is one cljsdoc file for every symbol, containing the follow sections:
 
 - description (markdown-formatted)
 - usage examples (markdown-formatted)
 - related symbols ("see also")
-- more
 
-Here is the cljsdoc file for [`cljs.core/assoc-in`](https://github.com/cljsinfo/cljs-api-docs/blob/master/cljsdoc/cljs.core_assoc-in.cljsdoc):
+As an example, here is the cljsdoc file for [`cljs.core/assoc-in`](https://github.com/cljsinfo/cljs-api-docs/blob/master/cljsdoc/cljs.core_assoc-in.cljsdoc):
 
     ===== Name
     cljs.core/assoc-in
