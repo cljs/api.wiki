@@ -84,9 +84,12 @@ Then navigate to your symbol's reference page to see your changes.
 
 ### Contribution Workflow
 
+:zap: __All symbol pages have a link to the _cljsdoc_ file at the bottom for easier contribution.__ :zap:
+
+If you want to see only symbols with unfinished cljsdoc files, follow this:
+
 1. Check [UNFINISHED.md] for symbols that are missing sections.
 1. Click _ref_ column for the full reference preview, and click _cljsdoc_ column to edit the cljsdoc.
-1. All symbol reference pages have a link to the _cljsdoc_ file at the bottom for easier contribution.
 
 [UNFINISHED.md]:https://github.com/cljsinfo/cljs-api-docs/blob/catalog/UNFINISHED.md
 
