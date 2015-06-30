@@ -54,8 +54,8 @@ As you can see, the lines starting with `=====` are section delimiters.  The tit
 |:-----|:------------|
 | `===== Name` | the fully-qualified symbol name |
 | `===== Description` | markdown-formatted description of the symbol |
-| `===== Signature` | overwrites the auto-generated API signature (parameter renaming) |
-| `===== Related` | list of related symbols (fully-qualified) one per line |
+| `===== Signature` | allows renaming function parameters (vector per line) |
+| `===== Related` | list of related fully-qualified symbols (one per line) |
 | `===== Example` | markdown-formatted example |
 
 The __cljsdoc compiler__ will catch most of the mistakes that you can make, like misspelling sections or referring to non-existent ClojureScript symbols.  Also, if it detects new symbols that do not have cljsdoc files, it will create stub files for them.
