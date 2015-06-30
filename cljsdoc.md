@@ -84,7 +84,10 @@ Then navigate to your symbol's reference page to see your changes.
 
 ### Contribution Workflow
 
-:zap: __All symbol pages have a link to the _cljsdoc_ file at the bottom for easier contribution.__ :zap:
+ <table>
+<tr><td>:zap:</td>
+<td>All symbol pages have a link to the _cljsdoc_ file at the bottom for easier contribution.</td>
+</tr></table>
 
 If you want to see only symbols with unfinished cljsdoc files, follow this:
 
