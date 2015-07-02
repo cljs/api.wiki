@@ -2,7 +2,7 @@ The ClojureScript API Docs Builder auto-generates a lot of API information, but 
 
 To this end, we use simple plaintext __cljsdoc__ files, namely one for every symbol.  This allows us to track their changes with Git and to simplify contributions with Pull Requests.
 
-For example, here is the cljsdoc file for [`cljs.core/assoc-in`](https://github.com/cljsinfo/cljs-api-docs/blob/master/cljsdoc/cljs.core_assoc-in.cljsdoc):
+For example, below is the cljsdoc file for [`cljs.core/assoc-in`](https://github.com/cljsinfo/cljs-api-docs/blob/master/cljsdoc/cljs.core_assoc-in.cljsdoc), rendered to its final page [here](https://github.com/cljsinfo/cljs-api-docs/blob/catalog/refs/cljs.core_assoc-in.md).
 
     ===== Name
     cljs.core/assoc-in
