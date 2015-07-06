@@ -54,6 +54,7 @@ Lines starting with `=====` are section delimiters.  The title of the section fo
 | `===== Signature` | allows renaming function parameters (vector per line) |
 | `===== Related` | list of related fully-qualified symbols (one per line) |
 | `===== Example` | markdown-formatted example |
+| `===== Moved` | if moved to a new symbol, the fully-qualified symbol name |
 
 ### Examples
 
