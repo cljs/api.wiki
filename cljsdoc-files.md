@@ -62,6 +62,26 @@ Example titles should have a hash like `===== Example#e76f20`.  This is done to 
 
 Here's an [[Examples Guide]] to help us write consistent examples.
 
+### Versioning
+
+If some attributes only apply after certain versions, include the version in parentheses after the title.
+
+`Moved` requires a version to know when it was moved.
+
+```
+===== Moved (0.0-3211)
+cljs.core/foo
+```
+
+`Description` can be updated at some version.
+
+```
+===== Description (0.0-3211)
+This symbol was removed because <reason>.  Use <alternative> instead.
+```
+
+> __NOTE__: this versioning option is only implemented to capture small change deltas (i.e. renames and removals).  We don't anticipate many different versions of each section to start flooding each file.  It it does, we'll separate changes into separate files. 
+
 ### Checking Errors
 
 The __cljsdoc compiler__ will catch most of the mistakes that you can make, like misspelling sections or referring to non-existent ClojureScript symbols.  Also, if it detects new symbols that do not have cljsdoc files, it will create stub files for them.
@@ -96,12 +116,3 @@ If you want to see only symbols with unfinished cljsdoc files, follow this:
 1. Click _ref_ column for the full reference preview, and click _cljsdoc_ column to edit the cljsdoc.
 
 [UNFINISHED.md]:https://github.com/cljsinfo/cljs-api-docs/blob/catalog/UNFINISHED.md
-
-### Different versions?
-
-There is currently no facility for applying cljsdoc files for different versions of an API symbol.
-
-If this becomes a problem, we can either:
-
-- append version suffixes to cljsdoc filenames, which will be used from that version up to the next version with a matching cljsdoc version suffix.
-- we can apply a similar scheme on a section-by-section basis by appending section titles with version in parentheses.
