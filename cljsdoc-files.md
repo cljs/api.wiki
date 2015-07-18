@@ -52,14 +52,63 @@ Lines starting with `=====` are section delimiters.  The title of the section fo
 
 | Section | Description |
 |:-----|:------------|
-| `===== Name` | the fully-qualified symbol name |
+| `===== Name` | the fully-qualified symbol name (a fake id for special forms and syntax) |
+| `===== Display` | a display name (required for syntax forms) |
 | `===== Description` | markdown-formatted description of the symbol |
 | `===== Signature` | allows renaming function parameters (vector per line) |
+| `===== Usage` | usage strings (for syntax forms) (one per line) |
 | `===== Related` | list of related fully-qualified symbols (one per line) |
 | `===== Example` | markdown-formatted example |
 | `===== Moved` | if moved to a new symbol, the fully-qualified symbol name |
 
-### Examples
+### The Name section
+
+The name section is straightforward for most symbols like `cljs.core/assoc-in`,
+which is a real namespace-qualified symbol.
+
+Special forms do not have a namespace but are named as if they existed in a `special/`
+or `specialrepl/` namespace.  This is never seen by the user, but is used behind the
+scenes for consistency.
+
+Syntax forms are named under a `syntax/` namespace.
+A unique symbol name is given to each form for identification.  The display name
+is the only one seen by the user.
+
+<pre>
+<b>===== Name</b>
+syntax/js-literal
+
+<b>===== Display</b>
+#js literal
+
+<b>===== Usage</b>
+#js {...}
+#js [...]
+</pre>
+
+### Linking to other entries
+
+A __description__ or __usage example__ can link to other cljsdoc entries using the names
+discussed in the previous section.  This is through standard github markdown rules, using
+the entry name as a link:
+
+| markdown link | description |
+|------|------|
+| `[cljs.core/foo]` | inline link, auto-named |
+| `[custom name](cljs.core/foo)` | inline link |
+| `[custom name]:cljs.core/foo` | ref link, replacing all refs to `[custom name]` |
+
+The __related__ section is just a list of the same type of names discussed in the previous section:
+
+<pre>
+<b>===== Related</b>
+cljs.core/foo
+syntax/js-literal
+special/try
+specialrepl/in-ns
+</pre>
+
+### The Example sections
 
 Example titles should have a hash like `===== Example#e76f20`.  This is done to create unique persisting anchor links to them. __[Generate example hash here](http://cljsinfo.github.io/cljs-api-docs/example-template.html)__
 
