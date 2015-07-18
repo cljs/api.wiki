@@ -1,49 +1,52 @@
-The ClojureScript API Docs Builder auto-generates a lot of API information, but we want to supplement that data with markdown descriptions, usage examples, and related symbols.
+Every API or Syntax entry has an associated __cljsdoc__ file to allow simple Pull Requests.  This wiki page describes its format.
 
-To this end, we use simple plaintext __cljsdoc__ files, namely one for every symbol.  This allows us to track their changes with Git and to simplify contributions with Pull Requests.
+The cljsdoc file is plaintext. Its purpose is to hold supplementary information like a markdown-formatted description, usage examples, and a list of related symbols.  The docs builder uses this file to supplement the auto-parsed information like history, source code, signature, etc.
 
 For example, below is the cljsdoc file for [`cljs.core/assoc-in`](https://github.com/cljsinfo/cljs-api-docs/blob/master/cljsdoc/cljs.core_assoc-in.cljsdoc), rendered to its final page [here](https://github.com/cljsinfo/cljs-api-docs/blob/catalog/refs/cljs.core_assoc-in.md).
 
-    ===== Name
-    cljs.core/assoc-in
-    
-    ===== Signature
-    [m [k & ks] v]
-    
-    ===== Description
-    
-    Associates a value in a nested associative structure, where `ks` is a sequence
-    of keys and `v` is the new value. Returns a new nested structure.
-    
-    If any levels do not exist, hash-maps will be created.
-    
-    ===== Related
-    cljs.core/assoc
-    cljs.core/update-in
-    cljs.core/get-in
-    
-    ===== Example#e76f20
-    
-    ```clj
-    (def users [{:name "James" :age 26}
-                {:name "John" :age 43}])
-    ```
-    
-    Update the age of the second (index 1) user:
-    
-    ```clj
-    (assoc-in users [1 :age] 44)
-    ;;=> [{:name "James", :age 26}
-    ;;    {:name "John", :age 44}]
-    ```
-    
-    Insert the password of the second (index 1) user:
-    
-    ```clj
-    (assoc-in users [1 :password] "nhoJ")
-    ;;=> [{:name "James", :age 26}
-    ;;    {:password "nhoJ", :name "John", :age 43}]
-    ```
+<pre>
+<b>===== Name</b>
+cljs.core/assoc-in
+
+<b>===== Signature</b>
+[m [k & ks] v]
+
+<b>===== Description</b>
+
+Associates a value in a nested associative structure, where `ks` is a sequence
+of keys and `v` is the new value. Returns a new nested structure.
+
+If any levels do not exist, hash-maps will be created.
+
+<b>===== Related</b>
+cljs.core/assoc
+cljs.core/update-in
+cljs.core/get-in
+
+<b>===== Example#e76f20</b>
+
+```clj
+(def users [{:name "James" :age 26}
+            {:name "John" :age 43}])
+```
+
+Update the age of the second (index 1) user:
+
+```clj
+(assoc-in users [1 :age] 44)
+;;=> [{:name "James", :age 26}
+;;    {:name "John", :age 44}]
+```
+
+Insert the password of the second (index 1) user:
+
+```clj
+(assoc-in users [1 :password] "nhoJ")
+;;=> [{:name "James", :age 26}
+;;    {:password "nhoJ", :name "John", :age 43}]
+```
+</pre>
+
 
 Lines starting with `=====` are section delimiters.  The title of the section follows the equal signs.  All lines following the section title (up to the next section line) belong to that section.
 
