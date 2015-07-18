@@ -70,7 +70,7 @@ Special forms do not have a namespace but are named as if they existed in a `spe
 or `specialrepl/` namespace.  This is never seen by the user, but is used behind the
 scenes for consistency.
 
-Syntax forms are named under a `syntax/` namespace.
+Likewise, syntax forms are named under a `syntax/` namespace.
 A unique symbol name is given to each form for identification.  The display name
 is the only one seen by the user.
 
