@@ -52,7 +52,7 @@ Lines starting with `=====` are section delimiters.  The title of the section fo
 
 | Section | Description |
 |:-----|:------------|
-| `===== Name` | the fully-qualified symbol name (a fake id for special forms and syntax) |
+| `===== Name` | the fully-qualified symbol name (possibly fake) |
 | `===== Display` | a display name (required for syntax forms) |
 | `===== Description` | markdown-formatted description of the symbol |
 | `===== Signature` | allows renaming function parameters (vector per line) |
