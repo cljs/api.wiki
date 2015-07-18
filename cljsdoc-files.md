@@ -71,8 +71,9 @@ or `specialrepl/` namespace.  This is never seen by the user, but is used behind
 scenes for consistency.
 
 Likewise, syntax forms are named under a `syntax/` namespace.
-A unique symbol name is given to each form for identification.  The display name
-is the only one seen by the user.
+A unique symbol name is given to each form for identification.  The __display__ name
+is used in place of the title/reflink text and contains some part of the syntax and a name.
+The __usage__ section is a place to show what the syntax looks like more fully.
 
 <pre>
 <b>===== Name</b>
