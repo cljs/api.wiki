@@ -87,19 +87,17 @@ syntax/js-literal
 #js [...]
 </pre>
 
-### Linking to other entries
+### Linking to vars
 
-A __description__ or __usage example__ can link to other cljsdoc entries using the names
-discussed in the previous section.  This is through standard github markdown rules, using
-the entry name as a link:
+A __description__ or __usage example__ can link to other var entries using the names
+discussed in the previous section, but with the `doc:` prefix.  This is implemented as a standard github markdown link label.  We append the markdown text with correct `[doc:cljs.core/foo]:<...>` URLs when processing them.
 
 | markdown link | description |
 |------|------|
-| `[cljs.core/foo]` | inline link, auto-named |
-| `[custom name](cljs.core/foo)` | inline link |
-| `[custom name]:cljs.core/foo` | ref link, replacing all refs to `[custom name]` |
+| `[doc:cljs.core/foo]` | inline link, auto-named |
+| `[custom name][doc:cljs.core/foo]` | inline link |
 
-The __related__ section is just a list of the same type of names discussed in the previous section:
+The __related__ section is just a list of the same type of names discussed in the previous section, but without the `doc:` prefix:
 
 <pre>
 <b>===== Related</b>
@@ -108,6 +106,34 @@ syntax/js-literal
 special/try
 specialrepl/in-ns
 </pre>
+
+### Linking to namespace pages
+
+Referencing namespaces is a little trickier, because we have a page for
+each API type (compiler or library), since they have different APIs.
+
+```
+  library/cljs.repl     <--- ns in the library API
+  compiler/cljs.repl    <--- ns in the compiler API
+```
+
+The syntax page is its own thing which requires no prefix:
+
+```
+  syntax                <--- syntax forms
+```
+
+The special forms namespaces are also in the library API for consistency
+even though there aren't compiler API versions for them:
+
+```
+  library/special       <--- special forms ns
+  library/specialrepl   <--- special forms REPL ns
+```
+
+Vars such as `cljs.core/foo` don't require an API type prefix like
+`library/cljs.core/foo` because we are (safely I hope) assuming that symbols
+of the same name between APIs have the same usages.
 
 ### The Example sections
 
