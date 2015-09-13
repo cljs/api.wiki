@@ -97,7 +97,7 @@ discussed in the previous section, but with the `doc:` prefix.  This is implemen
 | `[doc:cljs.core/foo]` | inline link, auto-named |
 | `[custom name][doc:cljs.core/foo]` | inline link |
 
-The __related__ section is just a list of the same type of names discussed in the previous section, but without the `doc:` prefix:
+The __related__ and __moved__ sections use the same type of names discussed in the previous section, but without the `doc:` prefix:
 
 <pre>
 <b>===== Related</b>
@@ -105,6 +105,9 @@ cljs.core/foo
 syntax/js-literal
 special/try
 specialrepl/in-ns
+
+<b>===== Moved</b>
+cljs.core/bar
 </pre>
 
 ### Linking to namespace pages
